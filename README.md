@@ -47,8 +47,8 @@ My ultimate goal is to work as a **Java/AI Developer**, contributing to projects
 ---
 
 ## 📫 Connect With Me
-
-- LinkedIn: [Your LinkedIn Profile](https://www.linkedin.com/in/YOURPROFILE)  
+https://www.linkedin.com/in/sravan-kumar-172659286?utm_source=share_via&utm_content=profile&utm_medium=member_android
+- LinkedIn:
 - Email:sravankumarkasani@gmail.com  
 
 ⭐ **“Always learning. Always building. Always secure.”**
